@@ -1,312 +1,12 @@
 ticker,sector,industry,mcap,asof
 TECH,Health Care,Biotechnology,11436205056,2026-11-15
 AES,Utilities,Utilities - Diversified,10639249408,2026-11-15
-FIVE,Consumer Discretionary,Specialty Retail,13580729344,2026-11-15
-AR,Energy,Oil & Gas E&P,11898448896,2026-11-15
-UNM,Financials,Insurance - Life,12373765120,2026-11-15
-SEIC,Financials,Asset Management,12915404800,2026-11-15
-EVR,Financials,Capital Markets,11255598080,2026-11-15
-SMTC,Technology,Semiconductors,10694182912,2026-11-15
-FHN,Financials,Banks - Regional,11079425024,2026-11-15
-AFG,Financials,Insurance - Property & Casualty,13325627392,2026-11-15
-SF,Financials,Capital Markets,10856977408,2026-11-15
-SITM,Technology,Semiconductors,13429434368,2026-11-15
-HUBS,Technology,Software - Application,10609721344,2026-11-15
-R,Industrials,Rental & Leasing Services,10777677824,2026-11-15
-AA,Materials,Aluminum,10490163200,2026-11-15
-FLS,Industrials,Specialty Industrial Machinery,10537585664,2026-11-15
-OGE,Utilities,Utilities - Regulated Electric,10658791424,2026-11-15
-AVTR,Health Care,Medical Instruments & Supplies,10530148352,2026-11-15
-GME,Consumer Discretionary,Specialty Retail,13041350656,2026-11-15
-WTFC,Financials,Banks - Regional,10492463104,2026-11-15
-ALLY,Financials,Credit Services,11493678080,2026-11-15
-BWA,Consumer Discretionary,Auto Parts,10219427840,2026-11-15
-CG,Financials,Asset Management,14075190272,2026-11-15
-ALSN,Consumer Discretionary,Auto Parts,10405549056,2026-11-15
-CNH,Industrials,Farm & Heavy Construction Machinery,19125630976,2026-11-15
-ONTO,Technology,Semiconductor Equipment & Materials,9994550272,2026-11-15
-SCI,Consumer Discretionary,Personal Services,10190332928,2026-11-15
-TTC,Industrials,Tools & Accessories,10023905280,2026-11-15
-AMG,Financials,Asset Management,9746923520,2026-11-15
-SSB,Financials,Banks - Regional,10113772544,2026-11-15
-TTEK,Industrials,Engineering & Construction,9835018240,2026-11-15
-ARW,Technology,Electronics & Computer Distribution,9752544256,2026-11-15
-DCI,Industrials,Specialty Industrial Machinery,10041639936,2026-11-15
-LFUS,Technology,Electronic Components,9847432192,2026-11-15
-KNX,Industrials,Trucking,10385171456,2026-11-15
-CFR,Financials,Banks - Regional,9835092992,2026-11-15
-AYI,Industrials,Electrical Equipment & Parts,9815260160,2026-11-15
-WTS,Industrials,Specialty Industrial Machinery,12028143616,2026-11-15
-MOG-A,Industrials,Aerospace & Defense,10752678912,2026-11-15
-AGNC,Real Estate,REIT - Mortgage,10483420160,2026-11-15
-UMBF,Financials,Banks - Regional,10167021568,2026-11-15
-ZION,Financials,Banks - Regional,9615715328,2026-11-15
-DKS,Consumer Discretionary,Specialty Retail,13312306176,2026-11-15
-CUBE,Real Estate,REIT - Industrial,10077215744,2026-11-15
-CRBG,Financials,Asset Management,15938598912,2026-11-15
-CART,Consumer Discretionary,Internet Retail,13930413056,2026-11-15
-OC,Industrials,Building Products & Equipment,8942210048,2026-11-15
-BRX,Real Estate,REIT - Retail,9298231296,2026-11-15
-VOYA,Financials,Financial Conglomerates,9110628352,2026-11-15
-STRL,Industrials,Engineering & Construction,8918636544,2026-11-15
-RMBS,Technology,Semiconductors,8806503424,2026-11-15
-AEIS,Industrials,Electrical Equipment & Parts,8893083648,2026-11-15
-CTRE,Real Estate,REIT - Healthcare Facilities,9809038336,2026-11-15
-ATR,Health Care,Medical Instruments & Supplies,9070328832,2026-11-15
-PRI,Financials,Insurance - Life,8903393280,2026-11-15
-HL,Materials,Other Precious Metals & Mining,8800283648,2026-11-15
-MUSA,Consumer Discretionary,Specialty Retail,9844179968,2026-11-15
-ORI,Financials,Insurance - Property & Casualty,9515584512,2026-11-15
-SAIA,Industrials,Trucking,9132423168,2026-11-15
-SANM,Technology,Electronic Components,8484997120,2026-11-15
-AAL,Industrials,Airlines,8726684672,2026-11-15
-DOCN,Technology,Software - Infrastructure,10185485312,2026-11-15
-PINS,Communication Services,Internet Content & Information,10982674432,2026-11-15
-DAR,Consumer Staples,Packaged Foods,8674814976,2026-11-15
-PB,Financials,Banks - Regional,8756736000,2026-11-15
-OSK,Industrials,Farm & Heavy Construction Machinery,8644612096,2026-11-15
-WMS,Industrials,Building Products & Equipment,9271521280,2026-11-15
-COLB,Financials,Banks - Regional,8654199808,2026-11-15
-THG,Financials,Insurance - Property & Casualty,8533537280,2026-11-15
-HQY,Health Care,Health Information Services,8557724672,2026-11-15
-ADC,Real Estate,REIT - Retail,9049223168,2026-11-15
-CGNX,Technology,Scientific & Technical Instruments,8420586496,2026-11-15
-EAT,Consumer Discretionary,Restaurants,8239163904,2026-11-15
-IDA,Utilities,Utilities - Regulated Electric,8627001344,2026-11-15
-KNSL,Financials,Insurance - Property & Casualty,8911462400,2026-11-15
-ONB,Financials,Banks - Regional,9475361792,2026-11-15
-REXR,Real Estate,REIT - Industrial,8176932864,2026-11-15
-CNM,Industrials,Industrial Distribution,8299957760,2026-11-15
-VMI,Industrials,Conglomerates,8056375296,2026-11-15
-SSD,Materials,Lumber & Wood Production,8027614208,2026-11-15
-KRYS,Health Care,Biotechnology,9045024768,2026-11-15
-GMED,Health Care,Medical Devices,9556507648,2026-11-15
-CHRD,Energy,Oil & Gas E&P,7973755392,2026-11-15
-UGI,Utilities,Utilities - Regulated Gas,8090749952,2026-11-15
-TTMI,Technology,Electronic Components,7806218752,2026-11-15
-VIAV,Technology,Communication Equipment,7554727424,2026-11-15
-VNOM,Energy,Oil & Gas Midstream,22111983616,2026-11-15
-ALV,Consumer Discretionary,Auto Parts,8671046656,2026-11-15
-NNN,Real Estate,REIT - Retail,7986858496,2026-11-15
-CYTK,Health Care,Biotechnology,7819097088,2026-11-15
-AXTA,Materials,Specialty Chemicals,7825489408,2026-11-15
-H,Consumer Discretionary,Lodging,17529319424,2026-11-15
-HLI,Financials,Capital Markets,9915423744,2026-11-15
-IDCC,Technology,Software - Application,7432900608,2026-11-15
-WAL,Financials,Banks - Regional,8043670528,2026-11-15
-PCTY,Technology,Software - Application,9260901376,2026-11-15
-SPXC,Industrials,Building Products & Equipment,7757295104,2026-11-15
-CROX,Consumer Discretionary,Footwear & Accessories,7486103552,2026-11-15
-CBSH,Financials,Banks - Regional,7890369024,2026-11-15
-CLF,Materials,Steel,7217899520,2026-11-15
-SLAB,Technology,Semiconductors,7392274432,2026-11-15
-FR,Real Estate,REIT - Industrial,7560972800,2026-11-15
-NFG,Energy,Oil & Gas Integrated,7292081152,2026-11-15
-FCFS,Financials,Credit Services,7921352704,2026-11-15
-FORM,Technology,Semiconductor Equipment & Materials,6847939584,2026-11-15
-CHE,Health Care,Medical Care Facilities,7104648192,2026-11-15
-STAG,Real Estate,REIT - Industrial,7274384896,2026-11-15
-JEF,Financials,Capital Markets,10493604864,2026-11-15
-CMC,Industrials,Metal Fabrication,6832926720,2026-11-15
-BSY,Technology,Software - Application,13407086592,2026-11-15
-TKR,Industrials,Tools & Accessories,7475618304,2026-11-15
-AVT,Technology,Electronics & Computer Distribution,6905264128,2026-11-15
-CORT,Health Care,Biotechnology,7982780928,2026-11-15
-PBF,Energy,Oil & Gas Refining & Marketing,8648055808,2026-11-15
-CVLT,Technology,Software - Application,6221578240,2026-11-15
-VLY,Financials,Banks - Regional,7883640832,2026-11-15
-KEX,Industrials,Marine Shipping,6745440256,2026-11-15
-AM,Energy,Oil & Gas Midstream,9664198656,2026-11-15
-DY,Industrials,Engineering & Construction,6681858048,2026-11-15
-BIO,Health Care,Medical Devices,9852498944,2026-11-15
-SWX,Utilities,Utilities - Regulated Gas,6788259840,2026-11-15
-BRKR,Health Care,Medical Devices,9406172160,2026-11-15
-ELF,Consumer Staples,Household & Personal Products,6978238464,2026-11-15
-VFC,Consumer Discretionary,Apparel Manufacturing,8140455936,2026-11-15
-ANF,Consumer Discretionary,Apparel Retail,6317629952,2026-11-15
-GATX,Industrials,Rental & Leasing Services,6680755200,2026-11-15
 BKH,Utilities,Utilities - Regulated Gas,6634699776,2026-11-15
-G,Technology,Information Technology Services,7292769280,2026-11-15
-ARWR,Health Care,Biotechnology,6754563072,2026-11-15
-FLR,Industrials,Engineering & Construction,6278465024,2026-11-15
-LNTH,Health Care,Drug Manufacturers - Specialty & Generic,6644129280,2026-11-15
-TEX,Industrials,Farm & Heavy Construction Machinery,6400055808,2026-11-15
-FAF,Financials,Insurance - Specialty,6623227392,2026-11-15
-HR,Real Estate,REIT - Healthcare Facilities,6705595392,2026-11-15
-EXLS,Technology,Information Technology Services,6521612800,2026-11-15
-LAD,Consumer Discretionary,Auto & Truck Dealerships,6410849792,2026-11-15
-CHDN,Consumer Discretionary,Gambling,6835640832,2026-11-15
-KTOS,Industrials,Aerospace & Defense,6384354304,2026-11-15
-UBSI,Financials,Banks - Regional,6476545536,2026-11-15
-AGCO,Industrials,Farm & Heavy Construction Machinery,7718356480,2026-11-15
-M,Consumer Discretionary,Department Stores,6451063296,2026-11-15
-SAIC,Technology,Information Technology Services,6294701056,2026-11-15
-FNB,Financials,Banks - Regional,6378290688,2026-11-15
-ULS,Industrials,Specialty Business Services,16224920576,2026-11-15
-DUOL,Technology,Software - Application,7799037952,2026-11-15
-NOV,Energy,Oil & Gas Equipment & Services,6449310720,2026-11-15
-RLI,Financials,Insurance - Property & Casualty,6389136384,2026-11-15
-MSA,Industrials,Security & Protection Services,6709302784,2026-11-15
-GBCI,Financials,Banks - Regional,6265049600,2026-11-15
-HRB,Consumer Discretionary,Personal Services,6078870016,2026-11-15
-GXO,Industrials,Integrated Freight & Logistics,6174784000,2026-11-15
-MTDR,Energy,Oil & Gas E&P,6616793600,2026-11-15
-SIGI,Financials,Insurance - Property & Casualty,6057142784,2026-11-15
-CTVA,Materials,Agricultural Inputs,6292856320,2026-11-15
-CRUS,Technology,Semiconductors,5992920064,2026-11-15
-SARO,Industrials,Aerospace & Defense,9101856768,2026-11-15
-HXL,Industrials,Aerospace & Defense,6015274496,2026-11-15
-QLYS,Technology,Software - Infrastructure,6037234688,2026-11-15
-CAVA,Consumer Discretionary,Restaurants,6803794944,2026-11-15
-NXST,Communication Services,Broadcasting,6408924672,2026-11-15
-RYN,Real Estate,REIT - Specialty,6379089920,2026-11-15
-TXNM,Utilities,Utilities - Regulated Electric,6483103232,2026-11-15
-SIRI,Communication Services,Entertainment,10717102080,2026-11-15
-WH,Consumer Discretionary,Lodging,5782491648,2026-11-15
-INGR,Consumer Staples,Packaged Foods,5863748608,2026-11-15
-VNT,Technology,Scientific & Technical Instruments,5795392000,2026-11-15
-ESNT,Financials,Insurance - Specialty,5681231872,2026-11-15
-CELH,Consumer Staples,Beverages - Non-Alcoholic,8123035136,2026-11-15
-WEX,Technology,Software - Infrastructure,5965810688,2026-11-15
-ST,Technology,Scientific & Technical Instruments,5612886528,2026-11-15
-OLLI,Consumer Staples,Discount Stores,5628972032,2026-11-15
-MTG,Financials,Insurance - Specialty,5524821504,2026-11-15
-FBIN,Industrials,Building Products & Equipment,5692754944,2026-11-15
-HOMB,Financials,Banks - Regional,5961019904,2026-11-15
-MP,Materials,Other Industrial Metals & Mining,6909666304,2026-11-15
-EXP,Materials,Building Materials,5495773184,2026-11-15
-HAE,Health Care,Medical Devices,5598382080,2026-11-15
-NJR,Utilities,Utilities - Regulated Gas,5610230272,2026-11-15
-MIDD,Industrials,Specialty Industrial Machinery,5886960640,2026-11-15
-VNO,Real Estate,REIT - Office,7069048320,2026-11-15
-ORA,Utilities,Utilities - Renewable,5562945536,2026-11-15
-AAON,Industrials,Building Products & Equipment,6617618432,2026-11-15
-PATH,Technology,Software - Infrastructure,6915732480,2026-11-15
-MTN,Consumer Discretionary,Resorts & Casinos,5450855424,2026-11-15
-CNX,Energy,Oil & Gas E&P,5223003136,2026-11-15
-TREX,Industrials,Building Products & Equipment,5272670720,2026-11-15
-FCN,Industrials,Consulting Services,5527421952,2026-11-15
-APPF,Technology,Software - Application,7954148864,2026-11-15
-NEU,Materials,Specialty Chemicals,6522356736,2026-11-15
-POR,Utilities,Utilities - Regulated Electric,5467977216,2026-11-15
-LEA,Consumer Discretionary,Auto Parts,5238956544,2026-11-15
-ENS,Industrials,Electrical Equipment & Parts,5088902144,2026-11-15
 VAL,Energy,Oil & Gas Drilling,5842938880,2026-11-15
-CNO,Financials,Insurance - Life,5249847808,2026-11-15
 NWE,Utilities,Utilities - Regulated Electric,5223963648,2026-11-15
-CHWY,Consumer Discretionary,Internet Retail,9051402240,2026-11-15
-SR,Utilities,Utilities - Regulated Gas,5251581440,2026-11-15
-FND,Consumer Discretionary,Home Improvement Retail,4977183232,2026-11-15
-OGS,Utilities,Utilities - Regulated Gas,5271200768,2026-11-15
-SBRA,Real Estate,REIT - Healthcare Facilities,5354492416,2026-11-15
-KRG,Real Estate,REIT - Retail,5193662464,2026-11-15
-HWC,Financials,Banks - Regional,5189987328,2026-11-15
-OZK,Financials,Banks - Regional,5470278144,2026-11-15
-LSTR,Industrials,Integrated Freight & Logistics,5045554688,2026-11-15
-ASB,Financials,Banks - Regional,5745736192,2026-11-15
-LIVN,Health Care,Medical Devices,5030527488,2026-11-15
-RYAN,Financials,Insurance Brokers,11883388928,2026-11-15
-BC,Consumer Discretionary,Recreational Vehicles,4890427904,2026-11-15
-MSM,Industrials,Industrial Distribution,6617527808,2026-11-15
-MUR,Energy,Oil & Gas E&P,5279292928,2026-11-15
-CUZ,Real Estate,REIT - Office,4879503872,2026-11-15
-ESAB,Industrials,Metal Fabrication,5176171008,2026-11-15
-BCO,Industrials,Security & Protection Services,4814313472,2026-11-15
-SON,Consumer Discretionary,Packaging & Containers,4838978560,2026-11-15
-LPX,Industrials,Building Products & Equipment,5303976960,2026-11-15
-SFM,Consumer Staples,Grocery Stores,4802553344,2026-11-15
-TNL,Consumer Discretionary,Travel Services,4739031040,2026-11-15
-DBX,Technology,Software - Infrastructure,7218684416,2026-11-15
-OPCH,Health Care,Medical Care Facilities,4741160960,2026-11-15
-MORN,Financials,Financial Data & Stock Exchanges,9137307648,2026-11-15
-WMG,Communication Services,Entertainment,16896444416,2026-11-15
-GAP,Consumer Discretionary,Apparel Retail,7401262080,2026-11-15
-AN,Consumer Discretionary,Auto & Truck Dealerships,5685076480,2026-11-15
-SHC,Health Care,Diagnostics & Research,4744328704,2026-11-15
-SYNA,Technology,Semiconductors,4693527040,2026-11-15
-AMKR,Technology,Semiconductor Equipment & Materials,8948425728,2026-11-15
-AVAV,Industrials,Aerospace & Defense,5972448768,2026-11-15
-PLNT,Consumer Discretionary,Leisure,4562107904,2026-11-15
-FHI,Financials,Asset Management,4713820160,2026-11-15
-EPR,Real Estate,REIT - Specialty,4610324480,2026-11-15
-KBR,Industrials,Engineering & Construction,4488218624,2026-11-15
-VVV,Consumer Discretionary,Auto & Truck Dealerships,4417511936,2026-11-15
-MAT,Consumer Discretionary,Leisure,4316760064,2026-11-15
-NOVT,Technology,Scientific & Technical Instruments,4496262656,2026-11-15
-UFPI,Materials,Lumber & Wood Production,4339783680,2026-11-15
-BROS,Consumer Discretionary,Restaurants,4952428032,2026-11-15
-ALK,Industrials,Airlines,4339635712,2026-11-15
-BILL,Technology,Software - Application,4678907904,2026-11-15
-ACI,Consumer Staples,Grocery Stores,6153910272,2026-11-15
-TXCP,Financials,Banks - Regional,4345263104,2026-11-15
-WING,Consumer Discretionary,Restaurants,4297660416,2026-11-15
-PVH,Consumer Discretionary,Apparel Manufacturing,4306043904,2026-11-15
-BBWI,Consumer Discretionary,Specialty Retail,4313192960,2026-11-15
-DOCS,Health Care,Health Information Services,5948171264,2026-11-15
-KRC,Real Estate,REIT - Office,4232629760,2026-11-15
-HIMS,Health Care,Drug Manufacturers - Specialty & Generic,4624956928,2026-11-15
-AVNT,Materials,Specialty Chemicals,4097369088,2026-11-15
-EXPO,Industrials,Engineering & Construction,4151804416,2026-11-15
-GNTX,Consumer Discretionary,Auto Parts,3942269184,2026-11-15
-VICR,Technology,Electronic Components,7339934720,2026-11-15
-THO,Consumer Discretionary,Recreational Vehicles,3988992512,2026-11-15
-ALGM,Technology,Semiconductors,5618743296,2026-11-15
-BDC,Technology,Communication Equipment,3983510272,2026-11-15
-STWD,Real Estate,REIT - Mortgage,4236680704,2026-11-15
-GHC,Industrials,Conglomerates,5186178560,2026-11-15
-NVST,Health Care,Medical Instruments & Supplies,3926847744,2026-11-15
-FFIN,Financials,Banks - Regional,4334912000,2026-11-15
-BYD,Consumer Discretionary,Resorts & Casinos,5458273792,2026-11-15
-DLB,Industrials,Specialty Business Services,5958272000,2026-11-15
-OLED,Technology,Electronic Components,4020175872,2026-11-15
-PAG,Consumer Discretionary,Auto & Truck Dealerships,13920286720,2026-11-15
-HLNE,Financials,Asset Management,6335377408,2026-11-15
-CBT,Materials,Specialty Chemicals,3692286464,2026-11-15
-KD,Technology,Information Technology Services,3661691648,2026-11-15
-CDP,Real Estate,REIT - Office,3838202624,2026-11-15
-IBOC,Financials,Banks - Regional,4211173376,2026-11-15
-SLGN,Consumer Discretionary,Packaging & Containers,4322394624,2026-11-15
-PII,Consumer Discretionary,Recreational Vehicles,3667740160,2026-11-15
-IRT,Real Estate,REIT - Residential,3617498112,2026-11-15
-ASH,Materials,Specialty Chemicals,3501818880,2026-11-15
-MMS,Industrials,Specialty Business Services,3388070912,2026-11-15
-HOG,Consumer Discretionary,Recreational Vehicles,3270132480,2026-11-15
-PK,Real Estate,REIT - Hotel & Motel,3267667968,2026-11-15
-IESC,Industrials,Engineering & Construction,7220690432,2026-11-15
-KNF,Materials,Building Materials,3195241984,2026-11-15
-GPK,Consumer Discretionary,Packaging & Containers,3218498816,2026-11-15
-FLG,Financials,Banks - Regional,4173410048,2026-11-15
-SLM,Financials,Credit Services,3233600256,2026-11-15
-LOPE,Consumer Staples,Education & Training Services,3076568064,2026-11-15
-POST,Consumer Staples,Packaged Foods,3568413440,2026-11-15
-KBH,Consumer Discretionary,Residential Construction,2910535168,2026-11-15
-SMG,Materials,Agricultural Inputs,3716782080,2026-11-15
-PSN,Technology,Information Technology Services,5247393280,2026-11-15
-CXT,Industrials,Business Equipment & Supplies,3276762112,2026-11-15
-YETI,Consumer Discretionary,Leisure,2867068160,2026-11-15
-PEGA,Technology,Software - Application,5307609088,2026-11-15
-BHF,Financials,Insurance - Life,2524182528,2026-11-15
-HGV,Consumer Discretionary,Resorts & Casinos,3330134016,2026-11-15
-CHH,Consumer Discretionary,Lodging,5286724608,2026-11-15
-EEFT,Technology,Software - Infrastructure,2612421376,2026-11-15
-FOUR,Technology,Software - Infrastructure,3355989760,2026-11-15
-CAR,Industrials,Rental & Leasing Services,4433129984,2026-11-15
-MZTI,Consumer Staples,Packaged Foods,3023044864,2026-11-15
-VC,Consumer Discretionary,Auto Parts,2032721792,2026-11-15
-WLK,Materials,Specialty Chemicals,8134888448,2026-11-15
-RH,Consumer Discretionary,Specialty Retail,2449761536,2026-11-15
-WHR,Consumer Discretionary,"Furnishings, Fixtures & Appliances",1910308864,2026-11-15
-IPGP,Technology,Semiconductor Equipment & Materials,2881201664,2026-11-15
-XRAY,Health Care,Medical Instruments & Supplies,1826081408,2026-11-15
-GEF,Consumer Discretionary,Packaging & Containers,4029966080,2026-11-15
-COLM,Consumer Discretionary,Apparel Manufacturing,3700572160,2026-11-15
-PPC,Consumer Staples,Packaged Foods,6695710208,2026-11-15
 VSAT,Technology,Communication Equipment,9425918976,2026-11-15
-MTCH,Communication Services,Internet Content & Information,9472052224,2026-11-15
-PAYC,Technology,Software - Application,11207357440,2026-11-15
 RHP,Real Estate,REIT - Hotel & Motel,9322593280,2026-11-15
 TGTX,Health Care,Biotechnology,9750546432,2026-11-15
-PTGX,Health Care,Biotechnology,8547121152,2026-11-15
 LTH,Consumer Discretionary,Leisure,10448555008,2026-11-15
 JXN,Financials,Insurance - Life,9178921984,2026-11-15
 EPAM,Technology,Information Technology Services,8324456960,2026-11-15
@@ -1513,3 +1213,303 @@ ACM,Industrials,Engineering & Construction,10570152960,2026-12-17
 NYT,Communication Services,Publishing,11898557440,2026-12-17
 MTZ,Industrials,Engineering & Construction,13769888768,2026-12-17
 AIT,Industrials,Industrial Distribution,10369890304,2026-12-17
+FIVE,Consumer Discretionary,Specialty Retail,10292209664,2026-12-17
+R,Industrials,Rental & Leasing Services,10088211456,2026-12-17
+EVR,Financials,Capital Markets,10420021248,2026-12-17
+OGE,Utilities,Utilities - Regulated Electric,10158514176,2026-12-17
+UNM,Financials,Insurance - Life,11059517440,2026-12-17
+SEIC,Financials,Asset Management,11602635776,2026-12-17
+SMTC,Technology,Semiconductors,10831459328,2026-12-17
+CNH,Industrials,Farm & Heavy Construction Machinery,18113947648,2026-12-17
+OC,Industrials,Building Products & Equipment,9954899968,2026-12-17
+AR,Energy,Oil & Gas E&P,9812995072,2026-12-17
+AFG,Financials,Insurance - Property & Casualty,11823577088,2026-12-17
+ALSN,Consumer Discretionary,Auto Parts,9989129216,2026-12-17
+DCI,Industrials,Specialty Industrial Machinery,9902212096,2026-12-17
+SCI,Consumer Discretionary,Personal Services,9858718720,2026-12-17
+FLS,Industrials,Specialty Industrial Machinery,9922576384,2026-12-17
+SITM,Technology,Semiconductors,14069276672,2026-12-17
+KRYS,Health Care,Biotechnology,10054636544,2026-12-17
+ALLY,Financials,Credit Services,10584624128,2026-12-17
+BWA,Consumer Discretionary,Auto Parts,9564774400,2026-12-17
+TTC,Industrials,Tools & Accessories,9069698048,2026-12-17
+SF,Financials,Capital Markets,9355655168,2026-12-17
+CG,Financials,Asset Management,12500269056,2026-12-17
+AMG,Financials,Asset Management,9181053952,2026-12-17
+WTS,Industrials,Specialty Industrial Machinery,11498475520,2026-12-17
+FHN,Financials,Banks - Regional,9318394880,2026-12-17
+KNX,Industrials,Trucking,9268521984,2026-12-17
+AGNC,Real Estate,REIT - Mortgage,9719137280,2026-12-17
+PAYC,Technology,Software - Application,10820058112,2026-12-17
+MOG-A,Industrials,Aerospace & Defense,10191358976,2026-12-17
+LFUS,Technology,Electronic Components,9563165696,2026-12-17
+CTRE,Real Estate,REIT - Healthcare Facilities,9850263552,2026-12-17
+BRX,Real Estate,REIT - Retail,8991358976,2026-12-17
+ADC,Real Estate,REIT - Retail,9372735488,2026-12-17
+CART,Consumer Discretionary,Internet Retail,13442956288,2026-12-17
+CUBE,Real Estate,REIT - Industrial,9693514752,2026-12-17
+AA,Materials,Aluminum,8930101248,2026-12-17
+AYI,Industrials,Electrical Equipment & Parts,9042030592,2026-12-17
+RMBS,Technology,Semiconductors,9415878656,2026-12-17
+EAT,Consumer Discretionary,Restaurants,8377916416,2026-12-17
+PINS,Communication Services,Internet Content & Information,10908119040,2026-12-17
+AVTR,Health Care,Medical Instruments & Supplies,9052946432,2026-12-17
+GMED,Health Care,Medical Devices,10391079936,2026-12-17
+TTEK,Industrials,Engineering & Construction,8733237248,2026-12-17
+STRL,Industrials,Engineering & Construction,9124833280,2026-12-17
+SANM,Technology,Electronic Components,9108711424,2026-12-17
+ATR,Health Care,Medical Instruments & Supplies,8603786240,2026-12-17
+WTFC,Financials,Banks - Regional,8557687296,2026-12-17
+KNSL,Financials,Insurance - Property & Casualty,8809040896,2026-12-17
+GME,Consumer Discretionary,Specialty Retail,10526855168,2026-12-17
+DKS,Consumer Discretionary,Specialty Retail,10678053888,2026-12-17
+ORI,Financials,Insurance - Property & Casualty,8848918528,2026-12-17
+AEIS,Industrials,Electrical Equipment & Parts,8876891136,2026-12-17
+ARW,Technology,Electronics & Computer Distribution,8563431424,2026-12-17
+SSB,Financials,Banks - Regional,8247834112,2026-12-17
+AAL,Industrials,Airlines,7958047744,2026-12-17
+UMBF,Financials,Banks - Regional,8612598784,2026-12-17
+HUBS,Technology,Software - Application,7941296640,2026-12-17
+ONTO,Technology,Semiconductor Equipment & Materials,8622153728,2026-12-17
+MUSA,Consumer Discretionary,Specialty Retail,8755289088,2026-12-17
+HQY,Health Care,Health Information Services,8014849536,2026-12-17
+QLYS,Technology,Software - Infrastructure,7829832704,2026-12-17
+WMS,Industrials,Building Products & Equipment,8440938496,2026-12-17
+OSK,Industrials,Farm & Heavy Construction Machinery,7936117760,2026-12-17
+CRBG,Financials,Asset Management,13505057792,2026-12-17
+SAIA,Industrials,Trucking,7935808512,2026-12-17
+REXR,Real Estate,REIT - Industrial,7602043392,2026-12-17
+AXTA,Materials,Specialty Chemicals,7881140736,2026-12-17
+HL,Materials,Silver,7631390208,2026-12-17
+PRI,Financials,Insurance - Life,7724426240,2026-12-17
+CFR,Financials,Banks - Regional,7975896064,2026-12-17
+ZION,Financials,Banks - Regional,7812588032,2026-12-17
+ANF,Consumer Discretionary,Apparel Retail,7583430144,2026-12-17
+NNN,Real Estate,REIT - Retail,7818122240,2026-12-17
+THG,Financials,Insurance - Property & Casualty,7642923008,2026-12-17
+VIAV,Technology,Communication Equipment,8181829120,2026-12-17
+CGNX,Technology,Scientific & Technical Instruments,7976068608,2026-12-17
+IDA,Utilities,Utilities - Regulated Electric,7920352768,2026-12-17
+ALV,Consumer Discretionary,Auto Parts,8072670720,2026-12-17
+VOYA,Financials,Financial Conglomerates,7590404608,2026-12-17
+H,Consumer Discretionary,Lodging,16928821248,2026-12-17
+VMI,Industrials,Conglomerates,7534046720,2026-12-17
+SLAB,Technology,Semiconductors,7528481792,2026-12-17
+SSD,Materials,Lumber & Wood Production,7370437632,2026-12-17
+PB,Financials,Banks - Regional,7393246720,2026-12-17
+VNOM,Energy,Oil & Gas Midstream,19694530560,2026-12-17
+FR,Real Estate,REIT - Industrial,7518495232,2026-12-17
+DAR,Consumer Staples,Packaged Foods,7171944448,2026-12-17
+PCTY,Technology,Software - Application,9025507328,2026-12-17
+DOCN,Technology,Software - Infrastructure,9210830848,2026-12-17
+CORT,Health Care,Biotechnology,8392097792,2026-12-17
+SPXC,Industrials,Building Products & Equipment,7330927104,2026-12-17
+CNM,Industrials,Industrial Distribution,6988097024,2026-12-17
+COLB,Financials,Banks - Regional,7148940288,2026-12-17
+HR,Real Estate,REIT - Healthcare Facilities,6979789312,2026-12-17
+STAG,Real Estate,REIT - Industrial,7097296384,2026-12-17
+FCFS,Financials,Credit Services,7600553472,2026-12-17
+CYTK,Health Care,Biotechnology,6743674880,2026-12-17
+CVLT,Technology,Software - Application,7085242368,2026-12-17
+HLI,Financials,Capital Markets,8941512704,2026-12-17
+ONB,Financials,Banks - Regional,7754288640,2026-12-17
+CROX,Consumer Discretionary,Footwear & Accessories,6560171520,2026-12-17
+CHE,Health Care,Medical Care Facilities,6624611328,2026-12-17
+UGI,Utilities,Utilities - Regulated Gas,6724200448,2026-12-17
+LNTH,Health Care,Drug Manufacturers - Specialty & Generic,6684678144,2026-12-17
+AM,Energy,Oil & Gas Midstream,9465814016,2026-12-17
+TKR,Industrials,Tools & Accessories,7099469312,2026-12-17
+MSA,Industrials,Security & Protection Services,6999370240,2026-12-17
+IDCC,Technology,Software - Application,6772329984,2026-12-17
+DUOL,Technology,Software - Application,7756105728,2026-12-17
+EXLS,Technology,Information Technology Services,6391934464,2026-12-17
+NFG,Energy,Oil & Gas Integrated,6338324480,2026-12-17
+G,Technology,Information Technology Services,6965004288,2026-12-17
+SARO,Industrials,Aerospace & Defense,9403830272,2026-12-17
+ELF,Consumer Staples,Household & Personal Products,6460104704,2026-12-17
+ARWR,Health Care,Biotechnology,6549579776,2026-12-17
+KEX,Industrials,Marine Shipping,6433959936,2026-12-17
+CBSH,Financials,Banks - Regional,6712333824,2026-12-17
+FLR,Industrials,Engineering & Construction,6195145216,2026-12-17
+CELH,Consumer Staples,Beverages - Non-Alcoholic,8551486976,2026-12-17
+SAIC,Technology,Information Technology Services,6152931840,2026-12-17
+TEX,Industrials,Farm & Heavy Construction Machinery,6211224064,2026-12-17
+GATX,Industrials,Rental & Leasing Services,5998476288,2026-12-17
+GXO,Industrials,Integrated Freight & Logistics,6105836032,2026-12-17
+TTMI,Technology,Electronic Components,6972698112,2026-12-17
+BIO,Health Care,Medical Devices,9443457024,2026-12-17
+BSY,Technology,Software - Application,11698310144,2026-12-17
+CHRD,Energy,Oil & Gas E&P,6115003392,2026-12-17
+KTOS,Industrials,Aerospace & Defense,5936263680,2026-12-17
+BRKR,Health Care,Medical Devices,8831935488,2026-12-17
+ULS,Industrials,Specialty Business Services,15815058432,2026-12-17
+WAL,Financials,Banks - Regional,6533667328,2026-12-17
+LAD,Consumer Discretionary,Auto & Truck Dealerships,5982336000,2026-12-17
+CHWY,Consumer Discretionary,Internet Retail,10028920832,2026-12-17
+JEF,Financials,Capital Markets,9136258048,2026-12-17
+CMC,Industrials,Metal Fabrication,5873919488,2026-12-17
+VNO,Real Estate,REIT - Diversified,7435636736,2026-12-17
+CHDN,Consumer Discretionary,Gambling,6135762432,2026-12-17
+TXNM,Utilities,Utilities - Regulated Electric,6512837632,2026-12-17
+AVT,Technology,Electronics & Computer Distribution,6207090176,2026-12-17
+FAF,Financials,Insurance - Specialty,5890148864,2026-12-17
+HXL,Industrials,Aerospace & Defense,5834347008,2026-12-17
+SIGI,Financials,Insurance - Property & Casualty,5864815104,2026-12-17
+SWX,Utilities,Utilities - Regulated Gas,5848699904,2026-12-17
+OLLI,Consumer Staples,Discount Stores,5505156096,2026-12-17
+VFC,Consumer Discretionary,Apparel Manufacturing,6876874240,2026-12-17
+NOV,Energy,Oil & Gas Equipment & Services,5971584000,2026-12-17
+CAVA,Consumer Discretionary,Restaurants,6390169088,2026-12-17
+HAE,Health Care,Medical Devices,5968602112,2026-12-17
+SIRI,Communication Services,Entertainment,10400804864,2026-12-17
+CLF,Materials,Steel,6116670976,2026-12-17
+AAON,Industrials,Building Products & Equipment,7000244736,2026-12-17
+HRB,Consumer Discretionary,Personal Services,5890462720,2026-12-17
+NXST,Communication Services,Broadcasting,6063420928,2026-12-17
+FORM,Technology,Semiconductor Equipment & Materials,6060892160,2026-12-17
+RLI,Financials,Insurance - Property & Casualty,5578225152,2026-12-17
+VNT,Technology,Scientific & Technical Instruments,5569631744,2026-12-17
+FCN,Industrials,Consulting Services,5627990016,2026-12-17
+VLY,Financials,Banks - Regional,6492733952,2026-12-17
+SBRA,Real Estate,REIT - Healthcare Facilities,5684563968,2026-12-17
+ESNT,Financials,Insurance - Specialty,5460422144,2026-12-17
+WH,Consumer Discretionary,Lodging,5350189568,2026-12-17
+UBSI,Financials,Banks - Regional,5459667456,2026-12-17
+AGCO,Industrials,Farm & Heavy Construction Machinery,6424838656,2026-12-17
+LIVN,Health Care,Medical Devices,5329648640,2026-12-17
+INGR,Consumer Staples,Packaged Foods,5245233152,2026-12-17
+FBIN,Industrials,Building Products & Equipment,5364577792,2026-12-17
+RYN,Real Estate,REIT - Specialty,5678873088,2026-12-17
+PBF,Energy,Oil & Gas Refining & Marketing,6641338368,2026-12-17
+NEU,Materials,Specialty Chemicals,6355524608,2026-12-17
+CRUS,Technology,Semiconductors,5425489920,2026-12-17
+NJR,Utilities,Utilities - Regulated Gas,5205458944,2026-12-17
+WEX,Technology,Software - Infrastructure,5509000704,2026-12-17
+FNB,Financials,Banks - Regional,5185430528,2026-12-17
+OGS,Utilities,Utilities - Regulated Gas,5132915200,2026-12-17
+POR,Utilities,Utilities - Regulated Electric,5282177536,2026-12-17
+EXP,Materials,Building Materials,5081439744,2026-12-17
+ORA,Utilities,Utilities - Renewable,5889924608,2026-12-17
+DBX,Technology,Software - Infrastructure,7793509888,2026-12-17
+MTG,Financials,Insurance - Specialty,5053311488,2026-12-17
+ST,Technology,Scientific & Technical Instruments,5304293888,2026-12-17
+DY,Industrials,Engineering & Construction,5186225664,2026-12-17
+MIDD,Industrials,Specialty Industrial Machinery,5531111936,2026-12-17
+CTVA,Materials,Agricultural Inputs,5058308096,2026-12-17
+BCO,Industrials,Security & Protection Services,5073466368,2026-12-17
+TREX,Industrials,Building Products & Equipment,4859931136,2026-12-17
+GBCI,Financials,Banks - Regional,4990162432,2026-12-17
+BILL,Technology,Software - Application,5326353408,2026-12-17
+MP,Materials,Other Industrial Metals & Mining,5797274624,2026-12-17
+LSTR,Industrials,Integrated Freight & Logistics,4874987520,2026-12-17
+MTDR,Energy,Oil & Gas E&P,5203593728,2026-12-17
+RYAN,Financials,Insurance Brokers,11482968064,2026-12-17
+WMG,Communication Services,Entertainment,17426927616,2026-12-17
+AVAV,Industrials,Aerospace & Defense,6273951744,2026-12-17
+CUZ,Real Estate,REIT - Office,4760973824,2026-12-17
+KRG,Real Estate,REIT - Retail,4846063104,2026-12-17
+APPF,Technology,Software - Application,7142211584,2026-12-17
+CNX,Energy,Oil & Gas E&P,4471553536,2026-12-17
+TNL,Consumer Discretionary,Travel Services,4764940288,2026-12-17
+HOMB,Financials,Banks - Regional,5002963456,2026-12-17
+OPCH,Health Care,Medical Care Facilities,4711201280,2026-12-17
+VVV,Consumer Discretionary,Auto & Truck Dealerships,4634551296,2026-12-17
+SHC,Health Care,Diagnostics & Research,4747185152,2026-12-17
+ENS,Industrials,Electrical Equipment & Parts,4682501632,2026-12-17
+SR,Utilities,Utilities - Regulated Gas,4619475968,2026-12-17
+MTN,Consumer Discretionary,Resorts & Casinos,4581347328,2026-12-17
+FND,Consumer Discretionary,Home Improvement Retail,4555035136,2026-12-17
+LPX,Industrials,Building Products & Equipment,4892105728,2026-12-17
+M,Consumer Discretionary,Department Stores,4599800832,2026-12-17
+MSM,Industrials,Industrial Distribution,6308266496,2026-12-17
+LEA,Consumer Discretionary,Auto Parts,4479450112,2026-12-17
+NOVT,Technology,Scientific & Technical Instruments,4892257792,2026-12-17
+CNO,Financials,Insurance - Life,4526360576,2026-12-17
+SYNA,Technology,Semiconductors,4648236544,2026-12-17
+SFM,Consumer Staples,Grocery Stores,4297118208,2026-12-17
+KBR,Industrials,Engineering & Construction,4451646976,2026-12-17
+EPR,Real Estate,REIT - Specialty,4428533248,2026-12-17
+AN,Consumer Discretionary,Auto & Truck Dealerships,5443600384,2026-12-17
+SON,Consumer Discretionary,Packaging & Containers,4344599552,2026-12-17
+EXPO,Industrials,Engineering & Construction,4389091328,2026-12-17
+OZK,Financials,Banks - Regional,4577874944,2026-12-17
+BROS,Consumer Discretionary,Restaurants,4435113472,2026-12-17
+GAP,Consumer Discretionary,Apparel Retail,6990539776,2026-12-17
+BC,Consumer Discretionary,Recreational Vehicles,4326493696,2026-12-17
+ALK,Industrials,Airlines,4132127232,2026-12-17
+MORN,Financials,Financial Data & Stock Exchanges,8254967296,2026-12-17
+PVH,Consumer Discretionary,Apparel Manufacturing,3948297472,2026-12-17
+ESAB,Industrials,Metal Fabrication,4467983872,2026-12-17
+FHI,Financials,Asset Management,4367824896,2026-12-17
+WING,Consumer Discretionary,Restaurants,4033081088,2026-12-17
+ASB,Financials,Banks - Regional,4681641984,2026-12-17
+GNTX,Consumer Discretionary,Auto Parts,3927896064,2026-12-17
+UFPI,Materials,Lumber & Wood Production,3880636928,2026-12-17
+MAT,Consumer Discretionary,Leisure,4031259904,2026-12-17
+HWC,Financials,Banks - Regional,4019951616,2026-12-17
+PLNT,Consumer Discretionary,Leisure,3791813888,2026-12-17
+KRC,Real Estate,REIT - Office,3839196928,2026-12-17
+AVNT,Materials,Specialty Chemicals,3755157248,2026-12-17
+STWD,Real Estate,REIT - Mortgage,3881755904,2026-12-17
+BDC,Technology,Communication Equipment,3879504384,2026-12-17
+PAG,Consumer Discretionary,Auto & Truck Dealerships,13920286720,2026-12-17
+GHC,Industrials,Conglomerates,4469396992,2026-12-17
+BYD,Consumer Discretionary,Resorts & Casinos,5181968384,2026-12-17
+PATH,Technology,Software - Infrastructure,4703876096,2026-12-17
+MUR,Energy,Oil & Gas E&P,3858970368,2026-12-17
+DOCS,Health Care,Health Information Services,5091806208,2026-12-17
+AMKR,Technology,Semiconductor Equipment & Materials,7677159424,2026-12-17
+IRT,Real Estate,REIT - Residential,3697295872,2026-12-17
+NVST,Health Care,Medical Instruments & Supplies,3638226944,2026-12-17
+TXCP,Financials,Banks - Regional,3479721728,2026-12-17
+CDP,Real Estate,REIT - Office,3587960320,2026-12-17
+ALGM,Technology,Semiconductors,5695201792,2026-12-17
+ACI,Consumer Staples,Grocery Stores,4780101632,2026-12-17
+KD,Technology,Information Technology Services,3487429120,2026-12-17
+CBT,Materials,Specialty Chemicals,3299385600,2026-12-17
+SLGN,Consumer Discretionary,Packaging & Containers,3936655104,2026-12-17
+FFIN,Financials,Banks - Regional,3616244224,2026-12-17
+ASH,Materials,Specialty Chemicals,3276152320,2026-12-17
+PSN,Technology,Information Technology Services,5977721856,2026-12-17
+MMS,Industrials,Specialty Business Services,3146400768,2026-12-17
+PK,Real Estate,REIT - Hotel & Motel,3178751744,2026-12-17
+IESC,Industrials,Engineering & Construction,7095942144,2026-12-17
+THO,Consumer Discretionary,Recreational Vehicles,3145540096,2026-12-17
+IBOC,Financials,Banks - Regional,3649973504,2026-12-17
+VICR,Technology,Electronic Components,6322819584,2026-12-17
+DLB,Industrials,Specialty Business Services,4861410304,2026-12-17
+GPK,Consumer Discretionary,Packaging & Containers,2954978560,2026-12-17
+BBWI,Consumer Discretionary,Specialty Retail,2921871616,2026-12-17
+OLED,Technology,Electronic Components,3270529280,2026-12-17
+PII,Consumer Discretionary,Recreational Vehicles,3209486080,2026-12-17
+KNF,Materials,Building Materials,2795598336,2026-12-17
+HLNE,Financials,Asset Management,4953125376,2026-12-17
+HOG,Consumer Discretionary,Recreational Vehicles,2853033984,2026-12-17
+POST,Consumer Staples,Packaged Foods,3199315456,2026-12-17
+FLG,Financials,Banks - Regional,3639787264,2026-12-17
+LOPE,Consumer Staples,Education & Training Services,2776819712,2026-12-17
+SLM,Financials,Credit Services,2672845568,2026-12-17
+CXT,Industrials,Business Equipment & Supplies,2899117056,2026-12-17
+HIMS,Health Care,Drug Manufacturers - Specialty & Generic,2918434560,2026-12-17
+KBH,Consumer Discretionary,Residential Construction,2434762752,2026-12-17
+CHH,Consumer Discretionary,Lodging,5124268544,2026-12-17
+YETI,Consumer Discretionary,Leisure,2422680064,2026-12-17
+PEGA,Technology,Software - Application,4531025408,2026-12-17
+SMG,Materials,Agricultural Inputs,2980490496,2026-12-17
+CAR,Industrials,Rental & Leasing Services,4848702976,2026-12-17
+EEFT,Technology,Software - Infrastructure,2438651648,2026-12-17
+HGV,Consumer Discretionary,Resorts & Casinos,2926757120,2026-12-17
+VC,Consumer Discretionary,Auto Parts,1977623168,2026-12-17
+MZTI,Consumer Staples,Packaged Foods,2934235904,2026-12-17
+FOUR,Technology,Software - Infrastructure,2844122624,2026-12-17
+WLK,Materials,Specialty Chemicals,7141207040,2026-12-17
+IPGP,Technology,Semiconductor Equipment & Materials,2933061632,2026-12-17
+BHF,Financials,Insurance - Life,1610343168,2026-12-17
+GEF,Consumer Discretionary,Packaging & Containers,3301161984,2026-12-17
+XRAY,Health Care,Medical Instruments & Supplies,1450484992,2026-12-17
+COLM,Consumer Discretionary,Apparel Manufacturing,3387280384,2026-12-17
+WHR,Consumer Discretionary,"Furnishings, Fixtures & Appliances",1334455168,2026-12-17
+PPC,Consumer Staples,Packaged Foods,7107643904,2026-12-17
+RH,Consumer Discretionary,Specialty Retail,1117283072,2026-12-17
+MTCH,Communication Services,Internet Content & Information,9517557760,2026-12-17
+PTGX,Health Care,Biotechnology,9417824256,2026-12-17
