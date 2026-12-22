@@ -9,9 +9,6 @@ OGN,Health Care,Drug Manufacturers - General,3650439936.0,2026-11-15
 DV,Communication Services,Advertising Agencies,2118223104.0,2026-11-15
 PCRX,Health Care,Drug Manufacturers - Specialty & Generic,1455199616.0,2026-11-15
 HZO,Consumer Discretionary,Specialty Retail,1166179584.0,2026-11-15
-HZN,Utilities,Utilities - Regulated Gas,11121195008.0,2026-11-19
-CHYM,Technology,Software - Application,12365449216.0,2026-11-19
-SITE,Industrials,Industrial Distribution,4738042880.0,2026-11-20
 RIG,Energy,Oil & Gas Drilling,5584609792.0,2026-12-02
 CTRI,Utilities,Utilities - Regulated Gas,2292973824.0,2026-12-02
 GRDN,Health Care,Medical Care Facilities,3251956736.0,2026-12-02
@@ -1514,3 +1511,13 @@ CENT,Consumer Staples,Packaged Foods,2189503744.0,2026-12-18
 AGNT,Real Estate,Real Estate Services,386254368.0,2026-12-18
 DFH,Consumer Discretionary,Residential Construction,650947520.0,2026-12-18
 INGM,Technology,Information Technology Services,6424952320.0,2026-12-19
+LNG,Energy,Oil & Gas Midstream,64381411328.0,2026-12-22
+HZN,Utilities,Utilities - Regulated Gas,10434836480.0,2026-12-22
+CHYM,Technology,Software - Application,12756905984.0,2026-12-22
+SITE,Industrials,Industrial Distribution,4783762944.0,2026-12-22
+MGNI,Communication Services,Advertising Agencies,4764738560.0,2026-12-22
+CDNA,Health Care,Diagnostics & Research,4880436736.0,2026-12-22
+COLD,Real Estate,REIT - Industrial,4352248320.0,2026-12-22
+GTX,Consumer Discretionary,Auto Parts,4209008640.0,2026-12-22
+FIGR,Financials,Capital Markets,5877530624.0,2026-12-22
+RKLB,Industrials,Aerospace & Defense,41132056576.0,2026-12-22
